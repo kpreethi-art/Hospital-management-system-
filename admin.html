@@ -257,7 +257,7 @@ function loginView(){return `<div class="login-page"><form class="login-card" id
   <button type="submit" class="btn btn-primary btn-block">Login</button>
   <p class="muted small center">Demo: admin / admin123</p></form></div>`}
 function bindLogin(){$('#loginForm').addEventListener('submit',ev=>{ev.preventDefault();const f=new FormData(ev.target);
-  if(f.get('username').trim()==='admin'&&f.get('password')==='admin123'){setSession(true);go('dashboard')}else $('#loginErr').classList.remove('hidden')})}
+  if(f.get('username').trim()==='kpreethi'&&f.get('password')==='kpreethi123'){setSession(true);go('dashboard')}else $('#loginErr').classList.remove('hidden')})}
 
 function bind(){
   const sb=$('#sidebar');
